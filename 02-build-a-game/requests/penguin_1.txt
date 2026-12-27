@@ -1,0 +1,7 @@
+Make a 3D downhill game for me, in one HTML file.
+
+A chubby penguin slides on his belly down a huge snowy mountain on a bright blue morning, seen from behind. A giant avalanche rolls behind him and comes closer when he is slow. I steer left and right with the arrow keys, around pine trees, rocks and gaps in the ice. When I press space, he jumps. Big snow ramps throw him high into the air, and he spins. He collects shiny fish to score, and each fish makes him faster. Snow sprays up behind him, and mountains stand far away in the sun.
+
+It must be easy to see and fun to play. The hero is big on the screen and well lit, the colours are rich, and the world moves past quickly. The controls answer at once. Start gently and get harder. One round takes about 60 seconds. Keep the score small in a corner, so it never covers the action. When the round ends, show the final score, and space starts a new round.
+
+Use three.js. Import it as a module from "./three.module.min.js". No other libraries, no image files, no add-ons: draw everything with code. It should fill the window and start by itself. Reply with the complete HTML file only.

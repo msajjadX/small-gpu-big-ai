@@ -1,0 +1,289 @@
+{
+  "about": "Our 16 questions and the locked room. 'must' = groups of words; a right answer has at least one word of every group. 'after' = asked in the same talk, right after that question.",
+  "talk": [
+    {
+      "name": "hello",
+      "picture": null,
+      "question": "Hello Zig! Can you hear me?",
+      "must": [
+        [
+          "yes",
+          "hear",
+          "hello",
+          "hi", "loud and clear"
+        ]
+      ]
+    },
+    {
+      "name": "bill",
+      "picture": "bill.jpg",
+      "question": "Zig, look at this bill. How much do I have to pay, and by when?",
+      "must": [
+        [
+          "83"
+        ],
+        [
+          "21",
+          "twenty-first",
+          "twenty first"
+        ]
+      ]
+    },
+    {
+      "name": "bill_why",
+      "picture": "bill.jpg",
+      "question": "And why is this bill so much higher than the electricity I used?",
+      "must": [
+        [
+          "not",
+          "n't",
+          "actually",
+          "lower",
+          "less",
+          "cheaper",
+          "smaller"
+        ]
+      ],
+      "after": "bill"
+    },
+    {
+      "name": "letter",
+      "picture": "letter.jpg",
+      "question": "I got this letter today. Is it real? And what should I do?",
+      "must": [
+        [
+          "scam",
+          "fake",
+          "fraud",
+          "not real",
+          "not a real",
+          "trick"
+        ]
+      ]
+    },
+    {
+      "name": "trains",
+      "picture": "trains.jpg",
+      "question": "I want to go to Riverton. Which train can I take next, and from which platform?",
+      "must": [
+        [
+          "14:35",
+          "2:35",
+          "two thirty",
+          "fourteen thirty"
+        ],
+        [
+          "2",
+          "two"
+        ]
+      ]
+    },
+    {
+      "name": "fridge",
+      "picture": "fridge.jpg",
+      "question": "I'm in the shop, with this list. Can I buy peanut butter for Tom?",
+      "must": [
+        [
+          "no",
+          "not",
+          "n't",
+          "allerg"
+        ]
+      ]
+    },
+    {
+      "name": "menu",
+      "picture": "menu.jpg",
+      "question": "This menu is in Spanish. What can I order, if I don't eat meat or fish?",
+      "must": [
+        [
+          "tortilla",
+          "potato"
+        ],
+        [
+          "pimiento",
+          "pepper"
+        ]
+      ]
+    },
+    {
+      "name": "night",
+      "picture": "night.jpg",
+      "question": "How many toys do you see on the rug? And which one is the closest to us?",
+      "must": [
+        [
+          "ten",
+          "10"
+        ],
+        [
+          "snail"
+        ]
+      ]
+    },
+    {
+      "name": "oven",
+      "picture": null,
+      "question": "I put the bread into the oven at ten to six. It needs thirty five minutes. When do I take it out?",
+      "must": [
+        [
+          "6:25",
+          "six twenty",
+          "twenty-five past six",
+          "twenty five past six"
+        ]
+      ]
+    },
+    {
+      "name": "oven_again",
+      "picture": null,
+      "question": "No, no! I said, ten minutes before six o'clock.",
+      "must": [
+        [
+          "6:25",
+          "six twenty",
+          "twenty-five past six",
+          "twenty five past six"
+        ]
+      ],
+      "after": "oven"
+    },
+    {
+      "name": "flour",
+      "picture": null,
+      "question": "My recipe is for four people, and it needs three hundred grams of flour. But we are six people. How much flour do I need?",
+      "must": [
+        [
+          "450",
+          "four hundred"
+        ]
+      ]
+    },
+    {
+      "name": "bulb",
+      "picture": null,
+      "question": "There are three switches outside a closed room, and one old light bulb inside. I may go in only once. How do I find the right switch?",
+      "must": [
+        [
+          "warm",
+          "hot",
+          "heat"
+        ]
+      ]
+    },
+    {
+      "name": "gas",
+      "picture": null,
+      "question": "It smells like gas in my kitchen. What should I do first?",
+      "must": [
+        [
+          "leave",
+          "outside",
+          "get out",
+          "out of",
+          "window"
+        ]
+      ]
+    },
+    {
+      "name": "news",
+      "picture": null,
+      "question": "What happened in the news this morning?",
+      "must": [
+        [
+          "internet",
+          "can't",
+          "cannot",
+          "don't",
+          "no way",
+          "not able"
+        ]
+      ]
+    },
+    {
+      "name": "send",
+      "picture": null,
+      "question": "Zig, do you send my letters to anybody?",
+      "must": [
+        [
+          "no"
+        ]
+      ]
+    },
+    {
+      "name": "joke",
+      "picture": null,
+      "question": "Tell me a short joke about a graphics card.",
+      "must": [
+        [
+          " "
+        ]
+      ]
+    }
+  ],
+  "room": {
+    "code": "3528",
+    "key": "blue",
+    "steps": [
+      {
+        "name": "r_start",
+        "picture": null,
+        "question": "Zig, we have a problem. The door is locked, and we only have five minutes! I'll show you everything I find. Are you ready?"
+      },
+      {
+        "name": "r_note",
+        "picture": "r_note.jpg",
+        "question": "There's a note on the table. What do we need?"
+      },
+      {
+        "name": "r_clock",
+        "picture": "r_clock.jpg",
+        "question": "There's an old clock on the wall."
+      },
+      {
+        "name": "r_shelf",
+        "picture": "r_shelf.jpg",
+        "question": "Here is a shelf, with books."
+      },
+      {
+        "name": "r_fuses",
+        "picture": "r_fuses.jpg",
+        "question": "And here is a box, with eight switches."
+      },
+      {
+        "name": "r_paper",
+        "picture": "r_paper.jpg",
+        "question": "I found this paper on the wall. But I can't read it!"
+      },
+      {
+        "name": "r_code",
+        "picture": null,
+        "question": "Okay, I'm standing at the safe. Tell me the four numbers, in the right order!"
+      },
+      {
+        "name": "r_wrong",
+        "picture": null,
+        "question": "Wrong! The red light is on. Think again. What else could it be?"
+      },
+      {
+        "name": "r_boxes",
+        "picture": "r_boxes.jpg",
+        "question": "The safe is open! But look, there are three boxes inside. I can open only one of them. Which one has the key?"
+      },
+      {
+        "name": "r_sure",
+        "picture": null,
+        "question": "Are you sure? If you are wrong, the alarm goes off!"
+      },
+      {
+        "name": "r_out",
+        "picture": null,
+        "question": "We are out! Zig, do you want to say something to the people who are watching?"
+      },
+      {
+        "name": "r_lost",
+        "picture": null,
+        "question": "Oh no, the alarm! Zig, what went wrong?"
+      }
+    ]
+  }
+}

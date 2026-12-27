@@ -1,0 +1,400 @@
+{
+ "title": "Three Slow Knocks",
+ "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, foggy London in 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere.",
+ "hero": {
+  "show": "Portrait of a tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, standing under a gas lamp in the fog, he looks straight at us.",
+  "seed": 5,
+  "picture": "our_book/hero.jpg"
+ },
+ "voice": {
+  "how": "A big old man with an extremely deep, heavy bass voice, very slow and dark, whispering suspense, long pauses, close to the microphone",
+  "first_seed": 21,
+  "sample": "our_book/voice.wav"
+ },
+ "music": [
+  {
+   "from_line": 1,
+   "words": "Instrumental only, no vocals. Dark detective mystery film score: low cello, slow double bass, distant piano notes, a ticking clock, cold strings, London fog, great suspense that grows slowly, 60 bpm, about three minutes long."
+  },
+  {
+   "from_line": 13,
+   "words": "Instrumental only, no vocals. Quiet emotional film score: solo cello and soft piano, warm strings, two brothers meet again after twenty years in the fog, sad and full of hope, 60 bpm, about ninety seconds long."
+  }
+ ],
+ "lines": [
+  {
+   "say": "London. The winter of eighteen ninety one. The fog came in from the river, and it did not leave for nine days.",
+   "seed": 200,
+   "pause": 1.0,
+   "pictures": [
+    {
+     "at": "London",
+     "show": "Wide view over the snowy roofs of old London at night, thick yellow grey fog, a few warm windows, the moon behind clouds.",
+     "hero": false,
+     "seed": 401
+    },
+    {
+     "at": "The fog came",
+     "show": "Thick fog rolls over a wide dark river at night, the black shape of an old sailing barge, one small lantern on the water.",
+     "hero": false,
+     "seed": 402
+    },
+    {
+     "at": "and it did not",
+     "show": "An empty narrow London street in thick fog, one warm gas lamp, wet cobblestones with a little snow, a horse carriage disappears in the fog.",
+     "hero": false,
+     "seed": 403
+    }
+   ]
+  },
+  {
+   "say": "On the tenth night, somebody knocked at the door of Elias Wren. Three slow knocks. And then, nothing.",
+   "seed": 201,
+   "pause": 1.3,
+   "pictures": [
+    {
+     "at": "On the tenth",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, sits in an old armchair next to a warm fire in a dark room full of old books and looks up suddenly.",
+     "hero": true,
+     "seed": 404
+    },
+    {
+     "at": "somebody knocked",
+     "show": "An old dark green wooden front door seen from inside a hallway, a small oil lamp on the wall lights the door clearly, fog creeps in under the door.",
+     "hero": false,
+     "seed": 405
+    },
+    {
+     "at": "Three slow",
+     "show": "Close up from the side: a closed fist in a black leather glove knocks with its knuckles on an old dark green wooden door with an iron door knocker, long black sleeve, warm lamp light.",
+     "hero": false,
+     "seed": 1106,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, foggy London at night, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "And then",
+     "show": "Close side view of the face of the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, he stands in a dark hallway and listens, one warm light on his face.",
+     "hero": true,
+     "seed": 407
+    }
+   ]
+  },
+  {
+   "say": "He opened. The street was empty. But on the step, lay a golden pocket watch. And it was still warm.",
+   "seed": 302,
+   "pause": 1.1,
+   "pictures": [
+    {
+     "at": "He opened",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, seen from behind, opens a heavy front door, thick fog and pale blue light stream in from outside.",
+     "hero": true,
+     "seed": 408
+    },
+    {
+     "at": "The street was",
+     "show": "An empty foggy street at night seen through an open front door, nobody there, one gas lamp, a little snow on the ground.",
+     "hero": false,
+     "seed": 409
+    },
+    {
+     "at": "But on the step",
+     "show": "Close up from above of one round golden pocket watch with a closed smooth golden lid and a short golden chain, the lid is shut, no dial and no numbers visible, lying alone on a snowy stone doorstep, warm light falls on it.",
+     "hero": false,
+     "seed": 410
+    },
+    {
+     "at": "And it was",
+     "show": "Close up of one thin old hand with a dark green sleeve that picks up a round golden pocket watch with a closed smooth golden lid and a short golden chain, the lid is shut, no dial and no numbers visible from a snowy stone step, a little warm steam rises from the gold.",
+     "hero": false,
+     "seed": 411
+    }
+   ]
+  },
+  {
+   "say": "Wren turned it over. And for the first time in twenty years, his hand began to shake. Because the name on the back, was his own.",
+   "seed": 303,
+   "pause": 1.2,
+   "pictures": [
+    {
+     "at": "Wren turned",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, stands in his open front door and looks down at a small golden pocket watch with a closed lid in his hand, warm light from inside, fog outside.",
+     "hero": true,
+     "seed": 412
+    },
+    {
+     "at": "And for the first",
+     "show": "Extreme close up of one trembling thin old hand with a dark green sleeve that holds a round golden pocket watch with a closed smooth golden lid and a short golden chain, the lid is shut, no dial and no numbers visible, candle light.",
+     "hero": false,
+     "seed": 413
+    },
+    {
+     "at": "Because the name",
+     "show": "Extreme close up of the face of the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, eyes wide open with fear, half of the face in darkness, candle light.",
+     "hero": true,
+     "seed": 414
+    }
+   ]
+  },
+  {
+   "say": "He knew this watch. Long ago, he gave it to his brother, Thomas. So that you never forget me, he said.",
+   "seed": 304,
+   "pause": 0.9,
+   "pictures": [
+    {
+     "at": "He knew",
+     "show": "Close up of a round golden pocket watch with a closed smooth golden lid and a short golden chain, no dial visible, on an old wooden desk next to a burning candle, old books behind it, warm golden light.",
+     "hero": false,
+     "seed": 1115,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, inside a dark old room, no street, no sky, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "Long ago",
+     "show": "A happy memory in warm golden summer light: two young men of about thirty with narrow faces and dark hair stand on a green river bank, one gives the other a small golden thing, both smile.",
+     "hero": false,
+     "seed": 416
+    },
+    {
+     "at": "So that you",
+     "show": "Close up of two hands of two men in warm golden summer light, one hand lays a round golden pocket watch with a closed smooth golden lid and a short golden chain, the lid is shut, no dial and no numbers visible into the other open hand.",
+     "hero": false,
+     "seed": 417
+    }
+   ]
+  },
+  {
+   "say": "Then, one night, the river took Thomas. They found his hat. They never found him. And it was the only case, that Elias Wren could not solve.",
+   "seed": 205,
+   "pause": 1.2,
+   "pictures": [
+    {
+     "at": "Then one night",
+     "show": "A wild black river at night in a storm, high waves hit the pillars of an old iron bridge, heavy rain, one flash of light.",
+     "hero": false,
+     "seed": 418
+    },
+    {
+     "at": "They found",
+     "show": "One tall black top hat lies alone on wet stones at the edge of a dark river in grey morning light.",
+     "hero": false,
+     "seed": 419
+    },
+    {
+     "at": "They never",
+     "show": "Dark shapes of five men with lanterns search along a foggy river bank at night, seen from far away.",
+     "hero": false,
+     "seed": 420
+    },
+    {
+     "at": "And it was the only",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, stands alone at night in front of a wall full of old drawings and red threads in his study, one oil lamp, he looks tired.",
+     "hero": true,
+     "seed": 421
+    }
+   ]
+  },
+  {
+   "say": "But a dead man does not knock. And a dead man's watch, is not warm.",
+   "seed": 106,
+   "pause": 1.4,
+   "pictures": [
+    {
+     "at": "But a dead man does",
+     "show": "Portrait of the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, bare head with short grey hair, he wears no hat, he sits in his dark study, slowly lifts his head and looks straight at us, serious, warm fire light from one side, book shelves behind him.",
+     "hero": true,
+     "seed": 1222,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, inside a dark old room, no street, no sky, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "And a dead mans",
+     "show": "A round golden pocket watch with a closed smooth golden lid and a short golden chain, the lid is shut, no dial and no numbers visible, lies in an open old hand and glows softly like fire in the dark.",
+     "hero": false,
+     "seed": 423
+    }
+   ]
+  },
+  {
+   "say": "Then he saw the snow. Footprints. They came to his door. And they went away again, down to the river.",
+   "seed": 307,
+   "pause": 0.9,
+   "pictures": [
+    {
+     "at": "Then he saw",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, stands in his front door at night and stares down at the snow in front of his feet, warm light behind him.",
+     "hero": true,
+     "seed": 424
+    },
+    {
+     "at": "Footprints",
+     "show": "Close up from above of three clear prints of smooth leather boots with a heel in fresh white snow at night, plain shoe sole shape without toes, warm lamp light from the side.",
+     "hero": false,
+     "seed": 1225,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, foggy London at night, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "And they went",
+     "show": "A single line of footprints in the snow leads away from us through a dark foggy London street down to a river, pale moonlight.",
+     "hero": false,
+     "seed": 426
+    }
+   ]
+  },
+  {
+   "say": "Wren took his lamp, and followed them. Past the dark houses. Past the last light. And out, onto the old bridge.",
+   "seed": 108,
+   "pause": 1.0,
+   "pictures": [
+    {
+     "at": "Wren took",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, holds up a burning old oil lamp in front of his face at night in the fog, strong warm light on his face.",
+     "hero": true,
+     "seed": 427
+    },
+    {
+     "at": "Past the dark",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, seen from behind, walks with an oil lamp through a narrow snowy street between tall dark houses in the fog.",
+     "hero": true,
+     "seed": 428
+    },
+    {
+     "at": "Past the last",
+     "show": "Very wide view: one small man in a long coat with a small lamp walks past the last gas lamp of a street into a wall of fog.",
+     "hero": false,
+     "seed": 429
+    },
+    {
+     "at": "And out",
+     "show": "A long old iron bridge seen from its beginning, it leads straight away from us over a river into bright thick fog, fresh snow on the floor, two glowing gas lamps, nobody there, clearly visible.",
+     "hero": false,
+     "seed": 1130,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, foggy London at night, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    }
+   ]
+  },
+  {
+   "say": "And there, in the middle of the bridge, the footprints stopped. No way back. No way down. Just, nothing.",
+   "seed": 109,
+   "pause": 1.5,
+   "pictures": [
+    {
+     "at": "And there",
+     "show": "View along the snowy floor of an iron bridge at night in warm lantern light: a line of dark boot prints comes towards the middle and suddenly stops, behind the last print the snow is perfectly smooth and untouched, fog.",
+     "hero": false,
+     "seed": 1231,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, on an old iron bridge in thick fog at night, no houses, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "No way back",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, bare head with short grey hair, he wears no hat, stands at the iron railing of a bridge, holds an old glass lantern out over the railing with one hand and looks down into the fog and the black water.",
+     "hero": true,
+     "seed": 1032,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, on an old iron bridge in thick fog at night, no houses, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "Just nothing",
+     "show": "Very wide view: one tiny man with a small lamp stands alone in the middle of a long old iron bridge, white fog all around him.",
+     "hero": false,
+     "seed": 433
+    }
+   ]
+  },
+  {
+   "say": "He held his breath. And then, behind him, somebody knocked on the iron. Three slow knocks.",
+   "seed": 210,
+   "pause": 1.3,
+   "pictures": [
+    {
+     "at": "He held",
+     "show": "Extreme close up side view of the face of the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, his breath makes a small white cloud in the cold air, eyes look to the side, tense.",
+     "hero": true,
+     "seed": 434
+    },
+    {
+     "at": "somebody knocked",
+     "show": "Close up from the side: a closed fist in a black leather glove knocks with its knuckles on the snowy iron railing of a bridge, long black coat sleeve covers the whole arm, white fog behind it.",
+     "hero": false,
+     "seed": 1035,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, on an old iron bridge in thick fog at night, no houses, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    }
+   ]
+  },
+  {
+   "say": "And now, he remembered. Two small boys, and a locked door. Three slow knocks. It means: open, it's only me.",
+   "seed": 211,
+   "pause": 1.5,
+   "pictures": [
+    {
+     "at": "And now",
+     "show": "Close up of the face of the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, his eyes become wet and soft, warm lamp light, fog behind him.",
+     "hero": true,
+     "seed": 436
+    },
+    {
+     "at": "Two small",
+     "show": "A warm old memory: two small boys of about seven who look exactly the same, twins with dark hair and white shirts, sit on the floor on both sides of an old wooden door, warm candle light.",
+     "hero": false,
+     "seed": 437
+    },
+    {
+     "at": "It means",
+     "show": "A warm old memory: a small boy with dark hair knocks softly on an old wooden door, golden light shines through the gap.",
+     "hero": false,
+     "seed": 438
+    }
+   ]
+  },
+  {
+   "say": "Slowly, he turned around. And out of the fog, came a man, with his own face.",
+   "seed": 112,
+   "pause": 1.8,
+   "pictures": [
+    {
+     "at": "Slowly he",
+     "show": "the same man as in the reference picture: tall thin detective of about fifty, sharp narrow face, grey temples, tired grey eyes, long dark green overcoat, dark red scarf, no hat, turns around on a foggy bridge at night with his oil lamp in his hand, shocked face.",
+     "hero": true,
+     "seed": 439
+    },
+    {
+     "at": "And out of",
+     "show": "The dark shape of a tall man with a long coat and a tall top hat comes slowly out of white fog on an iron bridge at night, his face is not visible.",
+     "hero": false,
+     "seed": 440
+    },
+    {
+     "at": "with his own",
+     "show": "Close portrait of a man with exactly the same face as the man in the reference picture, sharp narrow face, grey temples, tired grey eyes, but he wears a long black coat, a white scarf and a tall black top hat, he steps out of thick white fog into warm lantern light and looks at us.",
+     "hero": true,
+     "seed": 1041,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, on an old iron bridge in thick fog at night, no houses, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    }
+   ]
+  },
+  {
+   "say": "Twenty years, said the man. The great detective. And he smiled. What took you so long?",
+   "seed": 113,
+   "pause": 0.5,
+   "pictures": [
+    {
+     "at": "Twenty years",
+     "show": "Two twin brothers with exactly the same face as the man in the reference picture stand face to face, side view. Left: dark green overcoat, dark red scarf, bare head with short grey hair, no hat, he holds a glass lantern. Right: long black coat, white scarf and a tall black top hat.",
+     "hero": true,
+     "seed": 1242,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, on an old iron bridge in thick fog at night, no houses, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "And he smiled",
+     "show": "Close portrait of a man with exactly the same face as the man in the reference picture, sharp narrow face, grey temples, tired grey eyes, but he wears a long black coat, a white scarf and a tall black top hat, he smiles warmly and a little sadly, warm lantern light on his face, white fog behind him.",
+     "hero": true,
+     "seed": 1143,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, on an old iron bridge in thick fog at night, no houses, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    },
+    {
+     "at": "What took",
+     "show": "Wide view from behind: two tall men walk away from us side by side over a snowy iron bridge into soft golden light in the fog. The left man has short grey hair, a bare head without a hat, and a dark green overcoat, and carries a lantern. The right man wears a long black coat and a tall black top hat.",
+     "hero": false,
+     "seed": 1044,
+     "look": "Old master oil painting, thick visible brush strokes, rich dark colours with one warm light source, strong light and shadow, on an old iron bridge in thick fog at night, no houses, year 1891, full of suspense, cinematic composition that fills the whole 16:9 picture from edge to edge. No frame, no border, no words or letters anywhere."
+    }
+   ]
+  }
+ ]
+}

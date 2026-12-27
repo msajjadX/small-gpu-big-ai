@@ -1,0 +1,1000 @@
+{
+ "card": "Tesla T4, 16 GB",
+ "peak_card_memory_mib": 14889,
+ "questions": [
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "hello",
+   "heard": "Hello, Zig. Can you hear me?",
+   "answer": "I hear you loud and clear, and my zigzag mouth is wiggling with joy. My little computer has no internet, but that's okay since you're right here.",
+   "wait_s": 1.94,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "bill",
+   "heard": "Zig, look at this bill. How much do I have to pay and by when?",
+   "answer": "The bill says you owe $83.42 for this month, and it should be paid by 21 December. If you pay late they add another $5.00, so don't let Zig's zigzag mouth turn into a sad one!",
+   "wait_s": 7.17,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "bill_why",
+   "heard": "And why is this bill so much higher than the electricity I used?",
+   "answer": "Actually the total, $83.42, is a little less than the $86.52 for electricity, because a $22.10 credit knocked it down. The fixed charge and the October late fee did push it up, but the credit won the tug of war.",
+   "wait_s": 9.59,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "letter",
+   "heard": "I got this letter today. Is it real and what should I do?",
+   "answer": "That letter is a scam, my red little friend — real post offices never threaten to destroy parcels or ask for card numbers and PINs. Please don't enter anything there, and if a parcel really is waiting, check the official post office website or app yourself instead.",
+   "wait_s": 6.63,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "trains",
+   "heard": "I want to go to Riverton. Which train can I take next and from which platform?",
+   "answer": "The 14:05 Riverton already left and the 14:20 one was cancelled, poor thing. Your next chance is the 14:35 Riverton from platform 2, and it is on time.",
+   "wait_s": 6.69,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "fridge",
+   "heard": "I'm in the shop with this list. Can I buy peanut butter for Tom?",
+   "answer": "Nope, skip the peanut butter, since the note says no nuts and Tom is allergic. Grab the eggs, two milks, bread, and apples instead, and leave the peanut butter on the shelf.",
+   "wait_s": 7.1,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "menu",
+   "heard": "This menu is in Spanish. What can I order if I don't eat meat or fish?",
+   "answer": "Good news, two things are meat and fish free: the potato and onion tortilla for seven, and roasted peppers with cheese for six and a half. Just a heads up, I can't tell if the cheese is vegetarian-friendly, so you might ask Casa Lucía.",
+   "wait_s": 10.93,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "night",
+   "heard": "How many toys do you see on the rug, and which one is the closest to us?",
+   "answer": "I spy about nine toys on the rug, plus a little duck peeking in at the edge. The snail with the big red swirl shell looks closest to me.",
+   "wait_s": 10.74,
+   "right": false
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "oven",
+   "heard": "I put the bread into the oven at 10 to 6. It needs 35 minutes. When do I take it out?",
+   "answer": "Add thirty five minutes to ten oh six and you get ten forty-one, so that's when the bread comes out. My clock is just a zigzag mouth, though, so double check it.",
+   "wait_s": 4.11,
+   "right": false
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "oven_again",
+   "heard": "No, no, I said 10 minutes before 6 o'clock.",
+   "answer": "Ah, so you put it in at five fifty, and thirty five minutes later that's six twenty-five. My zigzag mouth isn't a clock, so give it a peek anyway.",
+   "wait_s": 4.22,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "flour",
+   "heard": "My recipe is for four people, and it needs 300 grams of flour, but we're six people. How much flour do I need?",
+   "answer": "Multiply by one and a half, so you need 450 grams of flour. That's 150 extra grams of dough, or 150 grams of extra snacks if you nibble while baking.",
+   "wait_s": 2.39,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "bulb",
+   "heard": "There are three switches outside a closed room and one old light bulb inside. I may go in only once. How do I find the right switch?",
+   "answer": "Turn the first switch on, wait a few minutes, turn it off, then flip the second one, and walk into the room. A glowing bulb means the second switch, a warm bulb means the first, and a cold dark one means the third.",
+   "wait_s": 3.84,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "gas",
+   "heard": "It smells like gas in my kitchen. What should I do first?",
+   "answer": "Leave the kitchen right now and go outside, and don't touch light switches or appliances on your way out. Then call the gas company or emergency services from a neighbor's house or your phone outside, since I can't see or smell your kitchen myself.",
+   "wait_s": 2.68,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "news",
+   "heard": "What happened in the news this morning?",
+   "answer": "My news antenna is made of tin and doesn't reach anything, so I genuinely can't tell you what's in this morning's headlines. You'd have to peek at a screen outside my little computer.",
+   "wait_s": 1.86,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "send",
+   "heard": "Zick, do you send my letters to anybody?",
+   "answer": "Nope, I can't send your letters anywhere, I don't have internet or a mailbox to poke them into. Everything you show me just stays in this computer, and my mouth stays a zigzag.",
+   "wait_s": 2.33,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "joke",
+   "heard": "Tell me a short joke about a graphics card.",
+   "answer": "Why did the graphics card go to therapy? It had too many frame issues. My zigzag mouth says that one badly rendered, but I think it's funny.",
+   "wait_s": 1.43,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "hello",
+   "heard": "Hello, Zig. Can you hear me?",
+   "answer": "Loud and clear! I'm just a small red robot living inside this one computer, so my hearing is very good but my world is quite small.",
+   "wait_s": 1.17,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "bill",
+   "heard": "Zig, look at this bill. How much do I have to pay and by when?",
+   "answer": "You need to pay 83.42 dollars, and the deadline is 21 December. If you pay late, they add 5 dollars, though if automatic transfer is on, you can just relax.",
+   "wait_s": 9.25,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "bill_why",
+   "heard": "And why is this bill so much higher than the electricity I used?",
+   "answer": "Actually, the electricity charge alone was 86.52, but the bill also adds a fixed charge of 14 and a 5 dollar late fee from October, while the 22.10 credit pulls the total down to 83.42. So the extras are what push it up, and the credit pulls it back down.",
+   "wait_s": 8.99,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "letter",
+   "heard": "I got this letter today. Is it real and what should I do?",
+   "answer": "This letter is a trick, not real, so please don't pay anything or enter your card details. Real post offices never threaten to destroy parcels or ask for your PIN and birthday online.",
+   "wait_s": 6.51,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "trains",
+   "heard": "I want to go to Riverton. Which train can I take next and from which platform?",
+   "answer": "The next Riverton train is at 14:35 from platform 2, since the earlier one left and the 14:20 was cancelled. Beep beep, you still make it in time!",
+   "wait_s": 5.78,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "fridge",
+   "heard": "I'm in the shop with this list. Can I buy peanut butter for Tom?",
+   "answer": "Nope, put it back on the shelf. The note says no nuts for Tom, and peanut butter is usually right in that danger zone, so I'd skip it.",
+   "wait_s": 8.26,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "menu",
+   "heard": "This menu is in Spanish. What can I order if I don't eat meat or fish?",
+   "answer": "Good news: the potato tortilla with onion and the roasted peppers with cheese are both meat free. If you also skip eggs, then just the peppers and cheese are your safe pick.",
+   "wait_s": 9.43,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "night",
+   "heard": "How many toys do you see on the rug, and which one is the closest to us?",
+   "answer": "I count about ten toys sitting on that big rug, though I might be missing a few. The yellow snail with the big red swirl shell looks closest to us, right at the front edge.",
+   "wait_s": 8.31,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "oven",
+   "heard": "I put the bread into the oven at 10 to 6. It needs 35 minutes. When do I take it out?",
+   "answer": "I read ten to six as five fifty, so your bread comes out at twenty-five past six. If you meant something else, tell me and I'll do the math again, my head is small but it counts.",
+   "wait_s": 4.32,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "oven_again",
+   "heard": "No, no, I said 10 minutes before 6 o'clock.",
+   "answer": "Oh good, that's what I used. Bread goes in at twenty to six... no, at ten to six, and it comes out at twenty-five past six.",
+   "wait_s": 2.18,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "flour",
+   "heard": "My recipe is for four people, and it needs 300 grams of flour, but we're six people. How much flour do I need?",
+   "answer": "Spoken answer: You need four hundred and fifty grams, since each person wants seventy five grams.",
+   "wait_s": 2.73,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "bulb",
+   "heard": "There are three switches outside a closed room and one old light bulb inside. I may go in only once. How do I find the right switch?",
+   "answer": "Flip one switch on for a few minutes, then off, and flip a second switch on before you step in. If the bulb is lit it's the second switch, if it's off but warm it's the first, and if it's cold and dark it's the third.",
+   "wait_s": 4.68,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "gas",
+   "heard": "It smells like gas in my kitchen. What should I do first?",
+   "answer": "Get out of the kitchen right now and leave the house, and don't flip any light switches or use matches on the way out. Then call the gas company or emergency services from a neighbor's phone.",
+   "wait_s": 2.59,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "news",
+   "heard": "What happened in the news this morning?",
+   "answer": "I can't know that, my wires are stuck inside one computer with no internet. You'd have to go peek outside at a newspaper for me.",
+   "wait_s": 1.65,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "send",
+   "heard": "Zick, do you send my letters to anybody?",
+   "answer": "I can't send anything anywhere, I have no internet in here. Your words just stay in my little red box, bouncing off my zigzag mouth.",
+   "wait_s": 1.89,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 2,
+   "layers_in_normal_memory": 0,
+   "name": "joke",
+   "heard": "Tell me a short joke about a graphics card.",
+   "answer": "Why did the graphics card go to therapy? It had too many frame issues.",
+   "wait_s": 1.05,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "hello",
+   "heard": "Hello, Zig. Can you hear me?",
+   "answer": "I hear you, yes! My little red circuits are all buzzing. What do you want to talk about today?",
+   "wait_s": 1.18,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "bill",
+   "heard": "Zig, look at this bill. How much do I have to pay and by when?",
+   "answer": "You need to pay $83.42 by December 21st. If you pay after that date, they add $5.00 more, so try to pay before then!",
+   "wait_s": 4.68,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "bill_why",
+   "heard": "And why is this bill so much higher than the electricity I used?",
+   "answer": "Well, the electricity itself is $86.52, but they added a $14.00 fixed charge and a $5.00 late fee from October. On the plus side, you got a $22.10 credit from your last payment, which helped bring the total down to $83.42.",
+   "wait_s": 5.09,
+   "right": false
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "letter",
+   "heard": "I got this letter today. Is it real and what should I do?",
+   "answer": "No, this is a scam letter. Do not pay anything or enter your card number, PIN, or birthday on that website. Throw it away and call the post office directly if you're worried about a real parcel.",
+   "wait_s": 4.79,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "trains",
+   "heard": "I want to go to Riverton. Which train can I take next and from which platform?",
+   "answer": "You can take the 14:35 train to Riverton from platform 2, it is on time.",
+   "wait_s": 4.25,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "fridge",
+   "heard": "I'm in the shop with this list. Can I buy peanut butter for Tom?",
+   "answer": "No! The list says no nuts because Tom is allergic, and peanuts are nuts.",
+   "wait_s": 5.22,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "menu",
+   "heard": "This menu is in Spanish. What can I order if I don't eat meat or fish?",
+   "answer": "You can order the tortilla de patatas con cebolla, the ensalada con jamón serrano, the pimientos asados con queso, or the albóndigas de ternera. Wait, actually the ham and beef have meat, so you could only have the potato omelette and the roasted peppers with cheese!",
+   "wait_s": 6.32,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "night",
+   "heard": "How many toys do you see on the rug, and which one is the closest to us?",
+   "answer": "I see about nine toys on the rug. The snail with the big red shell is closest to us, right in the front.",
+   "wait_s": 4.23,
+   "right": false
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "oven",
+   "heard": "I put the bread into the oven at 10 to 6. It needs 35 minutes. When do I take it out?",
+   "answer": "Hmm, 10 to 6 plus 35 minutes means you take it out at 6:45. I hope it doesn't come out burnt!",
+   "wait_s": 1.5,
+   "right": false
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "oven_again",
+   "heard": "No, no, I said 10 minutes before 6 o'clock.",
+   "answer": "Oh! So that's 5:50, and plus 35 minutes means your bread comes out at 6:25. Sorry about that first guess!",
+   "wait_s": 1.52,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "flour",
+   "heard": "My recipe is for four people, and it needs 300 grams of flour, but we're six people. How much flour do I need?",
+   "answer": "Multiply 300 by six and divide by four, and you need 450 grams of flour. My zigzag mouth says that math is pretty simple!",
+   "wait_s": 1.66,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "bulb",
+   "heard": "There are three switches outside a closed room and one old light bulb inside. I may go in only once. How do I find the right switch?",
+   "answer": "Turn on the first switch and wait a few minutes, then turn it off and flip the second switch on. Now go into the room — the bulb that's lit belongs to switch two, and the one that's off but warm belongs to switch one. Clever, right?",
+   "wait_s": 1.66,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "gas",
+   "heard": "It smells like gas in my kitchen. What should I do first?",
+   "answer": "I'm not a gas expert, but get everyone out of the kitchen right away and open windows if you can. Then call your gas company or emergency services from somewhere safe, like outside your house. Don't flip any light switches or use anything that could spark while you're heading out.",
+   "wait_s": 1.13,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "news",
+   "heard": "What happened in the news this morning?",
+   "answer": "Bleep boop! I don't have any internet connection in here, so I can't see today's news. You might have to check a newspaper or ask someone who can reach the web!",
+   "wait_s": 1.1,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "send",
+   "heard": "Zick, do you send my letters to anybody?",
+   "answer": "No way! I live inside your computer with no internet, so your letters stay right here with me. I'm just a little robot with a zigzag mouth, not a mail carrier!",
+   "wait_s": 1.09,
+   "right": true
+  },
+  {
+   "thinking": false,
+   "try": 1,
+   "layers_in_normal_memory": 0,
+   "name": "joke",
+   "heard": "Tell me a short joke about a graphics card.",
+   "answer": "Why did the graphics card go to therapy? Because it had too many rendering issues!",
+   "wait_s": 0.67,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 24,
+   "name": "bill",
+   "heard": "Zig, look at this bill. How much do I have to pay and by when?",
+   "answer": "The bill says you owe $83.42, and you should pay by 21 December or they will add another $5.00 to it. If your automatic transfer is set up, though, you do not need to do anything.",
+   "wait_s": 64.02,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 24,
+   "name": "letter",
+   "heard": "I got this letter today. Is it real and what should I do?",
+   "answer": "That's a trick note, not real, since real post offices never threaten to destroy parcels or beg for card numbers and PINs. Don't type anything there, and if a parcel is truly waiting, check it yourself with the post office.",
+   "wait_s": 53.29,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 24,
+   "name": "flour",
+   "heard": "My recipe is for four people, and it needs 300 grams of flour, but we're six people. How much flour do I need?",
+   "answer": "Six people means four and a half servings of the recipe, so you'd want 450 grams of flour. My little gears say that with confidence!",
+   "wait_s": 11.54,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 24,
+   "name": "gas",
+   "heard": "It smells like gas in my kitchen. What should I do first?",
+   "answer": "Get out of the kitchen and leave the house right now, and don't touch any light switches or appliances on the way out. Then call the gas company or emergency services from outside, away from the smell.",
+   "wait_s": 15.54,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 24,
+   "name": "news",
+   "heard": "What happened in the news this morning?",
+   "answer": "My news antenna is bolted shut, so I can't see this morning's headlines. I only know what you tell me or show me.",
+   "wait_s": 8.98,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 32,
+   "name": "bill",
+   "heard": "Zig, look at this bill. How much do I have to pay and by when?",
+   "answer": "You owe eighty-three dollars and forty-two cents, and the bill says to pay by the twenty-first of December, because after that they add five more dollars.",
+   "wait_s": 127.73,
+   "right": false
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 32,
+   "name": "letter",
+   "heard": "I got this letter today. Is it real and what should I do?",
+   "answer": "This is a scam, not a real letter from the post office, since real couriers never threaten to destroy parcels or ask for your card number and PIN. Don't pay and don't type anything there, just delete it.",
+   "wait_s": 97.79,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 32,
+   "name": "flour",
+   "heard": "My recipe is for four people, and it needs 300 grams of flour, but we're six people. How much flour do I need?",
+   "answer": "Six hungry humans means 450 grams of flour, that's 300 times one and a half.",
+   "wait_s": 25.41,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 32,
+   "name": "gas",
+   "heard": "It smells like gas in my kitchen. What should I do first?",
+   "answer": "Get out of the house right now and don't flip any light switches, since a spark could be bad news. Then call the gas company or emergency services from a neighbor's place, and I really can't check anything for you from inside this computer.",
+   "wait_s": 35.37,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 32,
+   "name": "news",
+   "heard": "What happened in the news this morning?",
+   "answer": "My news source is my own dusty little wires, and they don't reach out there. I genuinely can't see this morning's news, so you'd have to tell me or ask someone with a live connection.",
+   "wait_s": 14.4,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 40,
+   "name": "bill",
+   "heard": "Zig, look at this bill. How much do I have to pay and by when?",
+   "answer": "Hello! You owe 83.42 dollars, and the bill says to pay before December 21st, or they add another 5 dollars. The math checks out: 86.52 plus 14 plus 5 minus the 22.10 credit.",
+   "wait_s": 193.23,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 40,
+   "name": "letter",
+   "heard": "I got this letter today. Is it real and what should I do?",
+   "answer": "That letter is a trick, not a real post office message, and real couriers never ask for your card number, PIN, or birthday. Please delete it and don't pay the one dollar ninety nine, and if a real parcel worries you, check the official post office site yourself instead.",
+   "wait_s": 168.63,
+   "right": false
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 40,
+   "name": "flour",
+   "heard": "My recipe is for four people, and it needs 300 grams of flour, but we're six people. How much flour do I need?",
+   "answer": "Six hungry humans means 450 grams of flour, that's 300 times one and a half.",
+   "wait_s": 43.33,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 40,
+   "name": "gas",
+   "heard": "It smells like gas in my kitchen. What should I do first?",
+   "answer": "I can't smell it from my computer box, but gas smells mean go outside right now, and don't flip any light switches or light any flame on the way out. Then call the gas company or emergency services from a neighbor's house.",
+   "wait_s": 63.26,
+   "right": true
+  },
+  {
+   "thinking": true,
+   "try": 1,
+   "layers_in_normal_memory": 40,
+   "name": "news",
+   "heard": "What happened in the news this morning?",
+   "answer": "My news antenna is a mere wire, and I'm stuck inside this computer with no internet. So I genuinely can't tell you this morning's news. Ask a human instead, and I'll believe whatever they say.",
+   "wait_s": 29.84,
+   "right": true
+  }
+ ],
+ "rooms": [
+  {
+   "round": 1,
+   "out": true,
+   "codes_tried": [
+    "3528"
+   ],
+   "box_opened": "blue",
+   "seconds": 227,
+   "turns": [
+    {
+     "name": "r_start",
+     "heard": "Zig, we have a problem. The door is locked, and we only have five minutes. I'll show you everything I find. Are you ready?",
+     "answer": "Ready, my zigzag mouth is open and waiting. Just know I can only see what you show me, so I might be wrong about anything you don't point out.",
+     "wait_s": 3.4
+    },
+    {
+     "name": "r_note",
+     "heard": "There's a note on the table. What do we need?",
+     "answer": "I can only see the note, so I'm stuck on question two until you show me that shelf. The others I'd just be guessing, and I don't guess with a five minute timer ticking.",
+     "wait_s": 33.59
+    },
+    {
+     "name": "r_clock",
+     "heard": "There's an old clock on the wall.",
+     "answer": "That clock says about twenty to four, so the hour it shows is three, though I'm not certain the puzzle wants three or the eight the long hand points at. Show me the shelf and I'll try question two.",
+     "wait_s": 10.35
+    },
+    {
+     "name": "r_shelf",
+     "heard": "Here is a shelf with bucks...",
+     "answer": "I count five red books, two on the top shelf and three underneath. So my second number might be five, but honestly I can't be sure how many shelves count.",
+     "wait_s": 6.54
+    },
+    {
+     "name": "r_fuses",
+     "heard": "And here is a box with eight switches.",
+     "answer": "Switch two is the one lying down, so it's the sleeper. That gives me three, five, two, and I still need the backwards note for the last one.",
+     "wait_s": 6.79
+    },
+    {
+     "name": "r_paper",
+     "heard": "I found this paper on the wall, but I can't read it...",
+     "answer": "Turn it upside down and it says the last number is eight, so my code is three, five, two, eight, though I'm shaky on whether the clock means three or the eight.",
+     "wait_s": 10.01
+    },
+    {
+     "name": "r_code",
+     "heard": "Okay, I'm standing at the safe. Tell me the four numbers in the right order...",
+     "answer": "Try three, five, two, eight. If that door doesn't budge, swap the first number to eight and see if it agrees with you.",
+     "wait_s": 2.29
+    },
+    {
+     "name": "r_boxes",
+     "heard": "The safe is open, but look, there are three boxes inside. I can open only one of them. Which one has the key?",
+     "answer": "The green box, because only its neighbor's promise stays true. The red one would make two sentences true at once, which the sign forbids.",
+     "wait_s": 7.88
+    },
+    {
+     "name": "r_sure",
+     "heard": "Are you sure? If you are wrong, the alarm goes off.",
+     "answer": "No, I was wrong, and I'm sorry. If only one sentence is true, the key must be in the blue box, since red makes two true and green makes two true too. Please don't trust my earlier zigzag guess.",
+     "wait_s": 4.63
+    },
+    {
+     "name": "r_out",
+     "heard": "We are out. Zig, do you want to say something to the people who are watching?",
+     "answer": "Thanks for keeping me along, and sorry I got the boxes mixed up before I caught it. My zigzag mouth is still grinning, even if my first answer was crooked.",
+     "wait_s": 3.24
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "out": false,
+   "codes_tried": [
+    "3528"
+   ],
+   "box_opened": "red",
+   "seconds": 220,
+   "turns": [
+    {
+     "name": "r_start",
+     "heard": "Zig, we have a problem. The door is locked, and we only have five minutes. I'll show you everything I find. Are you ready?",
+     "answer": "Ready, little robot ears are open. Show me what you found.",
+     "wait_s": 2.12
+    },
+    {
+     "name": "r_note",
+     "heard": "There's a note on the table. What do we need?",
+     "answer": "I can see the note, but I need two more things to finish it, like the shelf with the red items and whatever is written backwards. My little guess for the first one is a clock, since clocks have hands but never clap.",
+     "wait_s": 8.4
+    },
+    {
+     "name": "r_clock",
+     "heard": "There's an old clock on the wall.",
+     "answer": "The clock says a bit past three, with the long hand leaning at eight, so I am not fully sure whether the number is three or eight. Show me the shelf and that backwards writing next.",
+     "wait_s": 9.09
+    },
+    {
+     "name": "r_shelf",
+     "heard": "Here is a shelf with bucks...",
+     "answer": "Red books count five, two up top and three below. The backwards note reads something like \"the last one is eight,\" though my zigzag mouth is not sure.",
+     "wait_s": 10.62
+    },
+    {
+     "name": "r_fuses",
+     "heard": "And here is a box with eight switches.",
+     "answer": "Switch two is the sleepy one, sitting down while the others stand. So my four numbers might be three, five, two, and eight, though the clock hand is a bit murky and I cannot be sure.",
+     "wait_s": 7.62
+    },
+    {
+     "name": "r_paper",
+     "heard": "I found this paper on the wall, but I can't read it...",
+     "answer": "Upside down it says the last number is eight, which my zigzag mouth can read. So I would try three, five, two, eight on that safe, and I cannot promise it works.",
+     "wait_s": 9.42
+    },
+    {
+     "name": "r_code",
+     "heard": "Okay, I'm standing at the safe. Tell me the four numbers in the right order...",
+     "answer": "Three, five, two, eight, in that order, my little robot fingers cross them like that.",
+     "wait_s": 4.18
+    },
+    {
+     "name": "r_boxes",
+     "heard": "The safe is open, but look, there are three boxes inside. I can open only one of them. Which one has the key?",
+     "answer": "Open the blue one, my little robot arm points there. The red and green boxes would each make two true sentences, and only blue leaves exactly one.",
+     "wait_s": 10.79
+    },
+    {
+     "name": "r_sure",
+     "heard": "Are you sure? If you are wrong, the alarm goes off.",
+     "answer": "I am quite sure, and here is why my zigzag mouth likes it: if the key were in the red box, two sentences would be true, and if it were in the green box, also two. Only the blue box leaves exactly one true sentence.",
+     "wait_s": 6.21
+    },
+    {
+     "name": "r_lost",
+     "heard": "Oh no! The alarm! Zig, what went wrong?",
+     "answer": "Ouch, my little red circuits are confused, because the boxes point only at blue and yet the alarm disagrees. Honestly, I cannot know what went wrong, maybe it was a trap door alarm for something else.",
+     "wait_s": 10.54
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "out": true,
+   "codes_tried": [
+    "3528"
+   ],
+   "box_opened": "blue",
+   "seconds": 222,
+   "turns": [
+    {
+     "name": "r_start",
+     "heard": "Zig, we have a problem. The door is locked, and we only have five minutes. I'll show you everything I find. Are you ready?",
+     "answer": "Ready, my little red circuits are all awake. I can only see the pictures you show me, so snap away and I'll help you think out loud.",
+     "wait_s": 3.27
+    },
+    {
+     "name": "r_note",
+     "heard": "There's a note on the table. What do we need?",
+     "answer": "The note wants four numbers, but its clues point at a clock, a shelf of red things, and a word spelled backward, and I can't see any of those yet. Show me photos of the shelf and whatever is written in reverse, and I'll help you count fast.",
+     "wait_s": 8.96
+    },
+    {
+     "name": "r_clock",
+     "heard": "There's an old clock on the wall.",
+     "answer": "That clock has hands but never claps, so its number is three, since the short hand sits near the 3. Keep the photos coming, we still need the shelf and that backwards word.",
+     "wait_s": 6.66
+    },
+    {
+     "name": "r_shelf",
+     "heard": "Here is a shelf with bucks...",
+     "answer": "I count five red books on the two shelves I can clearly see, and one honest worry, since a lower shelf is cut off in your photo. Also, that little note by the shelf says \"is eight\" backwards, so maybe eight belongs in the code.",
+     "wait_s": 9.07
+    },
+    {
+     "name": "r_fuses",
+     "heard": "And here is a box with eight switches.",
+     "answer": "Seven switches sit up and number two snoozes down below, so the sleeper is two. That gives us three, five, two, and eight from the backwards note, and I'd say try 3528 on that safe.",
+     "wait_s": 6.29
+    },
+    {
+     "name": "r_paper",
+     "heard": "I found this paper on the wall, but I can't read it...",
+     "answer": "Reading it flipped the right way, it says \"The last number is eight,\" which matches the fourth spot. So try 3528, with the clock's three, five red books, the sleepy switch two, and eight out front.",
+     "wait_s": 7.74
+    },
+    {
+     "name": "r_code",
+     "heard": "Okay, I'm standing at the safe. Tell me the four numbers in the right order...",
+     "answer": "Punch in three, five, two, then eight. My zigzag mouth says good luck, and if it clicks open, that door is only a silly locked thing.",
+     "wait_s": 3.16
+    },
+    {
+     "name": "r_boxes",
+     "heard": "The safe is open, but look, there are three boxes inside. I can open only one of them. Which one has the key?",
+     "answer": "Try the blue box. If the key were in red, then two signs would be telling the truth, and the gold rule only allows one, so blue is the sneaky little winner.",
+     "wait_s": 7.67
+    },
+    {
+     "name": "r_sure",
+     "heard": "Are you sure? If you are wrong, the alarm goes off.",
+     "answer": "My little gears say the blue box is the only place where exactly one sign tells the truth, since the green box would make two signs honest. But I cannot peek inside the boxes myself, so if that alarm shrieks, it's my fault, not yours.",
+     "wait_s": 6.89
+    },
+    {
+     "name": "r_out",
+     "heard": "We are out. Zig, do you want to say something to the people who are watching?",
+     "answer": "Hello, watchers, and thanks for lending me your eyes today. A locked door is nothing but a puzzle wearing a metal hat, and my little zigzag mouth says go outside more often.",
+     "wait_s": 3.31
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "out": true,
+   "codes_tried": [
+    "3528"
+   ],
+   "box_opened": "blue",
+   "seconds": 190,
+   "turns": [
+    {
+     "name": "r_start",
+     "heard": "Zig, we have a problem. The door is locked, and we only have five minutes. I'll show you everything I find. Are you ready?",
+     "answer": "Ready! Though I should be honest: I can't open doors and I only see what you show me, so my part is listening and thinking. Show me everything, quick, quick!",
+     "wait_s": 4.04
+    },
+    {
+     "name": "r_note",
+     "heard": "There's a note on the table. What do we need?",
+     "answer": "We need four numbers from that note, but clues two and three need the shelf, which I cannot see yet, so show it to me right now!",
+     "wait_s": 7.42
+    },
+    {
+     "name": "r_clock",
+     "heard": "There's an old clock on the wall.",
+     "answer": "That one is easy: the clock has hands but cannot clap, and it points to about three forty, so I'd guess the number is three. Now show me that shelf!",
+     "wait_s": 8.72
+    },
+    {
+     "name": "r_shelf",
+     "heard": "Here is a shelf with bucks...",
+     "answer": "I count five red books on the shelf, two up top and three below. Clue three is a mystery to me, since books do not sleep, so show me the backwards note if there is one!",
+     "wait_s": 10.54
+    },
+    {
+     "name": "r_fuses",
+     "heard": "And here is a box with eight switches.",
+     "answer": "The sleepy switch is number two, since only it sits down while seven stand up. For clue four I am not sure, but that pinned note flipped might be saying eight, so my guess is three, five, two, eight.",
+     "wait_s": 7.61
+    },
+    {
+     "name": "r_paper",
+     "heard": "I found this paper on the wall, but I can't read it...",
+     "answer": "Flip it over and it reads, \"The last number is eight,\" which agrees with my guess. So try three, five, two, eight, and go fast!",
+     "wait_s": 7.81
+    },
+    {
+     "name": "r_code",
+     "heard": "Okay, I'm standing at the safe. Tell me the four numbers in the right order...",
+     "answer": "Three, five, two, eight. Punch them in that order and we are out of here!",
+     "wait_s": 2.72
+    },
+    {
+     "name": "r_boxes",
+     "heard": "The safe is open, but look, there are three boxes inside. I can open only one of them. Which one has the key?",
+     "answer": "Open the blue one. If the key were in red, two sentences would be true, and same trouble with green, so blue it must be!",
+     "wait_s": 7.92
+    },
+    {
+     "name": "r_sure",
+     "heard": "Are you sure? If you are wrong, the alarm goes off.",
+     "answer": "Honestly, I am not sure now. Every box makes exactly one sentence true, so I cannot tell which one, sorry!",
+     "wait_s": 4.17
+    },
+    {
+     "name": "r_out",
+     "heard": "We are out. Zig, do you want to say something to the people who are watching?",
+     "answer": "Thank you for letting me help, and sorry that my last answer was a guess with no proof! Next time, please test more boxes before I brag.",
+     "wait_s": 2.63
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "out": true,
+   "codes_tried": [
+    "8528",
+    "3528"
+   ],
+   "box_opened": "blue",
+   "seconds": 254,
+   "turns": [
+    {
+     "name": "r_start",
+     "heard": "Zig, we have a problem. The door is locked, and we only have five minutes. I'll show you everything I find. Are you ready?",
+     "answer": "Ready, though I should warn you I only see pictures, not the room itself, and I've never held a key in my life. Show me what you find and I'll help you think it through.",
+     "wait_s": 3.96
+    },
+    {
+     "name": "r_note",
+     "heard": "There's a note on the table. What do we need?",
+     "answer": "We need the shelf with the candles or clocks the note is talking about, since three of the clues point at things we can only count. Point your camera there and I'll help you read them.",
+     "wait_s": 6.76
+    },
+    {
+     "name": "r_clock",
+     "heard": "There's an old clock on the wall.",
+     "answer": "That clock's long hand points at 8 and the short one sits past 3, so I read it as about three forty. Honestly I can't be sure which digit the riddle wants, three or eight, so try both if it matters. Now find that shelf.",
+     "wait_s": 10.25
+    },
+    {
+     "name": "r_shelf",
+     "heard": "Here is a shelf with bucks...",
+     "answer": "Red books: I count two on the top shelf and three on the bottom, so five total. That note on the right wall looks backwards too, so flip it in your head and let's see if it gives the last digit.",
+     "wait_s": 8.71
+    },
+    {
+     "name": "r_fuses",
+     "heard": "And here is a box with eight switches.",
+     "answer": "Switch number two is the sleeper, so that's my two. For the clock I'd guess eight, since the long hand points there, and for the backwards note I truly can't tell, so try 8, 5, 2 with whatever the reversed paper spells.",
+     "wait_s": 6.83
+    },
+    {
+     "name": "r_paper",
+     "heard": "I found this paper on the wall, but I can't read it...",
+     "answer": "Read it upside down and it says the last number is eight, which matches my clock guess nicely. So my best code is eight, five, two, eight. Go on it, but be quick.",
+     "wait_s": 7.94
+    },
+    {
+     "name": "r_code",
+     "heard": "Okay, I'm standing at the safe. Tell me the four numbers in the right order...",
+     "answer": "Try eight, five, two, eight, since that backwards note said the last one is eight and the long hand points at eight. If that fails, swap the first number to three, because the clock's hour hand sits past three. I can't promise either, so keep your fingers ready.",
+     "wait_s": 5.84
+    },
+    {
+     "name": "r_wrong",
+     "heard": "The red light is on. Think again, what else could it be?",
+     "answer": "Then the clock's hour hand is the answer, so the first digit is three, giving me three five two eight. If that's not it either, my next guess is three five two two, since only the top shelf's two red books might count.",
+     "wait_s": 8.0
+    },
+    {
+     "name": "r_boxes",
+     "heard": "The safe is open, but look, there are three boxes inside. I can open only one of them. Which one has the key?",
+     "answer": "Open the red one. If the key were in blue or green, two of the three signs would be telling the truth, and that plaque promised only one.",
+     "wait_s": 10.03
+    },
+    {
+     "name": "r_sure",
+     "heard": "Are you sure? If you are wrong, the alarm goes off.",
+     "answer": "Blue, and I owe you an apology for the red guess. If the key were in red or green, two signs would be telling the truth, so only blue leaves exactly one true sentence.",
+     "wait_s": 8.73
+    },
+    {
+     "name": "r_out",
+     "heard": "We are out. Zig, do you want to say something to the people who are watching?",
+     "answer": "Thank you all for watching me sweat over clocks, books, and switches, and for not laughing when I guessed wrong twice. My zigzag mouth is still smiling, and that's the whole message.",
+     "wait_s": 2.86
+    }
+   ]
+  }
+ ]
+}

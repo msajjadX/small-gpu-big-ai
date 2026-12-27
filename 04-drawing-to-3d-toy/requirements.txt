@@ -1,0 +1,4 @@
+diffusers>=0.37
+transformers
+accelerate
+pillow

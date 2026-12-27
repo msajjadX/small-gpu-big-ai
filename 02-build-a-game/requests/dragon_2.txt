@@ -1,0 +1,8 @@
+I played it, and it is fun! The dragon looks great and the wings are lovely. Please improve these things:
+
+1. The dragon is too close to me, and the thick tail hides where I am flying. Make the dragon about half as big on the screen, with a thinner tail that always stays low behind him, and move the camera a little higher and further back, so that I always see the rings and rocks in front of me.
+2. The clouds are big flat shapes, and they cover everything. Make them soft and fluffy, out of many small round puffs, and never let one come between me and the dragon.
+3. The sea looks like a brown floor. Make it real golden water, with moving waves and bright sparkles where the sun shines on it. Make the floating islands much bigger and more of them, close to where I fly, with grass, trees and long shining waterfalls.
+4. Make it more exciting. Put the rings in curved lines that I can follow, and give more points for many rings in a row. Make the fire a long, bright stream. When a rock breaks, it should be a real explosion with light and many pieces.
+
+Keep everything else that works. Reply with the complete HTML file only.

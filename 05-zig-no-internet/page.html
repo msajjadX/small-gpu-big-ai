@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zig</title>
+<style>
+  :root { color-scheme:dark; --bg:#0b1020; --card:#151d36; --line:#2a3560; --text:#f3f5ff; --soft:#a9b3d6; --red:#d92a2a; --green:#25b04b; --orange:#ff9d5c; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--text); font:18px/1.5 system-ui, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:28px 16px 40px; display:grid; gap:20px; }
+  header { display:flex; gap:22px; align-items:center; }
+  header svg { width:120px; flex:none; }
+  h1 { margin:0; font-size:34px; line-height:1.15; }
+  #state { color:var(--soft); margin:4px 0 0; }
+  #talk { min-height:220px; max-height:46vh; overflow:auto; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; }
+  #talk p { margin:0 0 14px; overflow-wrap:anywhere; }
+  #talk b { display:block; font-size:14px; }
+  .me b { color:var(--orange); } .zig b { color:#6fe08c; } .problem { color:#ff8d8d; }
+  #talk img { display:block; max-width:220px; max-height:150px; border-radius:8px; margin:6px 0; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+  button, .file { font:inherit; font-weight:600; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 18px; cursor:pointer; }
+  button:hover, .file:hover { border-color:var(--soft); }
+  button:focus-visible, .file:focus-within, input:focus-visible { outline:3px solid var(--orange); outline-offset:2px; }
+  button:disabled { opacity:.5; cursor:default; }
+  #hold { background:var(--green); border-color:var(--green); color:#04140a; font-size:20px; padding:16px 26px; touch-action:none; user-select:none; }
+  #hold.on { background:var(--red); border-color:var(--red); color:#fff; }
+  #words { flex:1 1 240px; min-width:0; font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .file input { position:absolute; opacity:0; width:1px; height:1px; }
+  #shown { display:none; align-items:center; gap:12px; color:var(--soft); }
+  #shown img { max-height:90px; border-radius:8px; }
+  body.over { outline:4px dashed var(--orange); outline-offset:-10px; }
+  .speaking #mouth { animation:chat .22s infinite alternate; transform-origin:60px 47px; }
+  @keyframes chat { to { transform:scaleY(1.9); } }
+  @media (prefers-reduced-motion:reduce) { .speaking #mouth { animation:none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg id="robot" viewBox="0 0 120 150" aria-hidden="true">
+      <rect x="26" y="8" width="68" height="52" rx="8" fill="#d92a2a"/><rect x="18" y="24" width="9" height="18" rx="3" fill="#b01f1f"/><rect x="93" y="24" width="9" height="18" rx="3" fill="#b01f1f"/>
+      <circle cx="46" cy="28" r="8" fill="#ffd257"/><circle cx="74" cy="28" r="8" fill="#ffd257"/>
+      <polyline id="mouth" points="40,48 45,43 50,50 55,43 60,50 65,43 70,50 75,43 80,48" fill="none" stroke="#ffe9b0" stroke-width="3"/>
+      <rect x="32" y="64" width="56" height="50" rx="7" fill="#d92a2a"/><circle cx="60" cy="89" r="13" fill="#25b04b"/>
+      <path d="M31 72 q-18 8 -16 30 M89 72 q18 8 16 30" fill="none" stroke="#8a93a6" stroke-width="8" stroke-linecap="round"/>
+      <rect x="38" y="116" width="12" height="16" fill="#8a93a6"/><rect x="70" y="116" width="12" height="16" fill="#8a93a6"/>
+      <rect x="28" y="130" width="28" height="15" rx="7" fill="#d92a2a"/><rect x="64" y="130" width="28" height="15" rx="7" fill="#d92a2a"/>
+    </svg>
+    <div><h1>Zig</h1><p id="state" role="status">Ready. Hold the green button and talk.</p></div>
+  </header>
+  <section id="talk" aria-live="polite" aria-label="Your talk with Zig"></section>
+  <div id="shown"><img id="small" alt="The picture for your next question"><span>Zig sees this with your next question.</span><button id="nopic">Remove</button></div>
+  <div class="row">
+    <button id="hold">Hold to talk</button>
+    <label class="file">Show a picture<input id="file" type="file" accept="image/*"></label>
+    <button id="new">New talk</button>
+  </div>
+  <form class="row" id="form">
+    <input id="words" autocomplete="off" placeholder="Or write your question" aria-label="Write your question">
+    <button>Ask</button>
+  </form>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const hold = $("hold");
+let picture = null, busy = false, recorder = null, wanted = false, sound = null, queue = Promise.resolve();
+const state = text => { $("state").textContent = text; };
+
+function line(who, name, text, image) {
+  const p = document.createElement("p"), b = document.createElement("b"), s = document.createElement("span");
+  p.className = who; b.textContent = name; s.textContent = text; p.append(b, s);
+  if (image) { const i = document.createElement("img"); i.src = image; i.alt = "The picture you showed"; p.append(i); }
+  $("talk").append(p); $("talk").scrollTop = 1e9;
+  return s;
+}
+
+// ---- pictures: chosen, dropped or pasted. Big photos are made smaller first.
+async function show(file) {
+  if (!file || !file.type.startsWith("image/")) return;
+  try {
+    const image = await createImageBitmap(file), k = Math.min(1, 1600 / Math.max(image.width, image.height)), c = document.createElement("canvas");
+    c.width = Math.round(image.width * k); c.height = Math.round(image.height * k);
+    c.getContext("2d").drawImage(image, 0, 0, c.width, c.height);
+    picture = c.toDataURL("image/jpeg", .92); $("small").src = picture; $("shown").style.display = "flex";
+  } catch { state("I cannot open this picture. Try a JPG or PNG."); }
+}
+const clearPicture = () => { picture = null; $("shown").style.display = "none"; $("file").value = ""; };
+$("file").onchange = e => show(e.target.files[0]);
+$("nopic").onclick = clearPicture;
+addEventListener("paste", e => show([...e.clipboardData.files][0]));
+addEventListener("dragover", e => { e.preventDefault(); document.body.classList.add("over"); });
+addEventListener("dragleave", e => { if (!e.relatedTarget) document.body.classList.remove("over"); });
+addEventListener("drop", e => { e.preventDefault(); document.body.classList.remove("over"); show(e.dataTransfer.files[0]); });
+
+// ---- the microphone
+async function start() {
+  if (busy || wanted) return;
+  wanted = true;
+  sound ??= new AudioContext(); sound.resume();
+  try {
+    const mic = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1 } });
+    if (!wanted) { mic.getTracks().forEach(t => t.stop()); return; }
+    const parts = [];
+    recorder = new MediaRecorder(mic);
+    recorder.ondataavailable = e => parts.push(e.data);
+    recorder.onstop = async () => {
+      mic.getTracks().forEach(t => t.stop());
+      try { ask({ sound: await toWav(new Blob(parts)) }); } catch { state("That was too short. Hold the button while you talk."); }
+    };
+    recorder.start(); hold.classList.add("on"); hold.textContent = "Listening ..."; state("I am listening.");
+  } catch { wanted = false; state("I cannot reach your microphone. Allow it in the browser, or write your question."); }
+}
+function stop() {
+  if (!wanted) return;
+  wanted = false; hold.classList.remove("on"); hold.textContent = "Hold to talk";
+  if (recorder && recorder.state === "recording") recorder.stop();
+}
+hold.onpointerdown = e => { hold.setPointerCapture(e.pointerId); start(); };
+hold.onpointerup = hold.onpointercancel = stop;
+hold.onkeydown = e => { if ((e.key === " " || e.key === "Enter") && !e.repeat) { e.preventDefault(); start(); } };
+hold.onkeyup = e => { if (e.key === " " || e.key === "Enter") stop(); };
+hold.onblur = stop;
+
+const base64 = bytes => { let s = ""; for (let i = 0; i < bytes.length; i += 32768) s += String.fromCharCode(...bytes.subarray(i, i + 32768)); return btoa(s); };
+async function toWav(blob) {          // the recording becomes a plain WAV with 16,000 numbers per second
+  const a = await sound.decodeAudioData(await blob.arrayBuffer());
+  if (a.duration < .3) throw 0;
+  const o = new OfflineAudioContext(1, Math.ceil(a.duration * 16000), 16000), s = o.createBufferSource();
+  s.buffer = a; s.connect(o.destination); s.start();
+  const x = (await o.startRendering()).getChannelData(0), d = new DataView(new ArrayBuffer(44 + x.length * 2));
+  const text = (at, t) => [...t].forEach((c, i) => d.setUint8(at + i, c.charCodeAt(0)));
+  text(0, "RIFF"); d.setUint32(4, 36 + x.length * 2, true); text(8, "WAVEfmt "); d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true);
+  d.setUint32(24, 16000, true); d.setUint32(28, 32000, true); d.setUint16(32, 2, true); d.setUint16(34, 16, true); text(36, "data"); d.setUint32(40, x.length * 2, true);
+  x.forEach((v, i) => d.setInt16(44 + i * 2, Math.max(-1, Math.min(1, v)) * 32767, true));
+  return base64(new Uint8Array(d.buffer));
+}
+
+// ---- one question. The answer comes sentence by sentence, and each one is played as soon as the one before is over.
+const bytes = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0)).buffer;
+function play(b64) {
+  queue = queue.then(async () => {
+    const s = sound.createBufferSource(); s.buffer = await sound.decodeAudioData(bytes(b64)); s.connect(sound.destination);
+    $("robot").classList.add("speaking"); state("Zig is talking."); s.start(); await new Promise(r => { s.onended = r; }); $("robot").classList.remove("speaking");
+  }).catch(() => {});
+}
+async function ask(question) {
+  if (busy) return;
+  busy = true; hold.disabled = true; $("new").disabled = true; sound ??= new AudioContext(); sound.resume();
+  const image = picture; clearPicture(); state(image ? "Zig looks and thinks ..." : "Zig thinks ...");
+  let answer = null, waited = "";
+  try {
+    const r = await fetch("/ask", { method: "POST", body: JSON.stringify({ ...question, picture: image && image.split(",")[1] }) });
+    if (!r.ok) throw new Error("Zig does not answer.");
+    const reader = r.body.pipeThrough(new TextDecoderStream()).getReader(); let rest = "";
+    for (;;) {
+      const { done, value } = await reader.read(); if (done) break;
+      const lines = (rest + value).split("\n"); rest = lines.pop();
+      for (const l of lines) {
+        const e = JSON.parse(l);
+        if (e.heard !== undefined) e.heard ? line("me", "You", e.heard, image) : line("problem", "", "I did not hear any words. Please try again.");
+        if (e.sentence) { answer ??= line("zig", "Zig", ""); answer.textContent += (answer.textContent ? " " : "") + e.sentence; $("talk").scrollTop = 1e9; play(e.sound); }
+        if (e.waited) waited = ` The first word came after ${e.waited} seconds.`;
+        if (e.problem) line("problem", "Something went wrong", e.problem);
+      }
+    }
+  } catch (e) { line("problem", "Something went wrong", "Is zig.py still running? " + e.message); }
+  await queue; busy = false; hold.disabled = false; $("new").disabled = false; state("Ready." + waited);
+}
+$("form").onsubmit = e => { e.preventDefault(); const text = $("words").value.trim(); if (text && !busy) { $("words").value = ""; ask({ text }); } };
+$("new").onclick = async () => { await fetch("/forget", { method: "POST", body: "{}" }); $("talk").replaceChildren(); state("A new talk. Zig has forgotten the old one."); };
+</script>
+</body>
+</html>

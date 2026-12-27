@@ -1,0 +1,7 @@
+Make a 3D deep sea game for me, in one HTML file.
+
+I steer a small round yellow submarine, seen from behind, with a big glass window and two strong headlights. I go down into the dark ocean with the arrow keys, up, down, left and right. The deeper I go, the darker and stranger it gets: coral and fish first, then glowing jellyfish, then giant creatures with their own light. I collect glowing pearls to score. I must not touch the jellyfish. When I press space, I send out a bright sound wave that lights up everything around me for a moment. Near the end, a giant whale swims slowly past. Show how deep I am, in metres.
+
+It must be easy to see and fun to play. The hero is big on the screen and well lit, the colours are rich, and the world moves past quickly. The controls answer at once. Start gently and get harder. One round takes about 60 seconds. Keep the score small in a corner, so it never covers the action. When the round ends, show the final score, and space starts a new round.
+
+Use three.js. Import it as a module from "./three.module.min.js". No other libraries, no image files, no add-ons: draw everything with code. It should fill the window and start by itself. Reply with the complete HTML file only.

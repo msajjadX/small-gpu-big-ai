@@ -1,0 +1,9 @@
+This is so cute, and really fun to play! The penguin, the scarf and the flips are perfect, so do not change how the game plays. Only change these things:
+
+1. The score and all the text are far too small. People watch this on a phone. Make the score number very big and bold, about one tenth of the screen height, in the top left corner, with the time just as big in the top right corner. All other words, the hearts, the combo and the help text should be at least one twentieth of the screen height, bright, with a dark shadow behind them, and must grow with the window (use vh for the sizes). The final score screen should fill most of the screen. The text may never cover the hero. The danger bar of the avalanche should be long and thick, in the middle at the top, with the word AVALANCHE in it.
+2. The snow that flies up is made of white squares. Make it soft round puffs of snow powder, and much more of it, like a cloud behind him.
+3. When he jumps high, he leaves the top of the screen. Let the camera go up and back with him, so that I always see all of him.
+4. When the avalanche is close, I want to be scared: big rolling clouds of snow come in from the left and the right, chunks of snow fly past me, and the screen shakes. When a new round begins, it should start far away.
+5. The snow on some mountain tops flickers with thin stripes, because two surfaces lie on top of each other. Fix that. The mountains near the track should be further away.
+
+Keep everything else exactly as it is. Reply with the complete HTML file only.

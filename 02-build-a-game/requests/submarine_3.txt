@@ -1,0 +1,9 @@
+This is beautiful! The sun rays, the coral and the glowing jellyfish are perfect, so do not change how the game plays. Only change these things:
+
+1. The score and all the text are far too small. People watch this on a phone. Make the score number very big and bold, about one tenth of the screen height, in the top left corner, with the time just as big in the top right corner. All other words, the hearts, the combo and the help text should be at least one twentieth of the screen height, bright, with a dark shadow behind them, and must grow with the window (use vh for the sizes). The final score screen should fill most of the screen. The text may never cover the hero. Show the depth in metres in big numbers too, under the score.
+2. The big rocks on the left and right float in the water like balls. Put them together as two solid canyon walls that stand on the sea floor and go up on both sides.
+3. The pearls are small and hard to see. Make them bigger, bright and golden, with a soft glow and a sparkle when I collect them.
+4. The sun rays have hard edges. Make them soft and fading at the edges.
+5. The whale is the big moment near the end, but she looks like a simple blue balloon and hides behind my submarine. Make her three times as big, with a real whale shape: a long body, a light belly with lines, big side fins, an eye, and a wide tail that swings up and down. She swims slowly past above me, so that nothing hides her, and a soft light falls on her.
+
+Keep everything else exactly as it is. Reply with the complete HTML file only.

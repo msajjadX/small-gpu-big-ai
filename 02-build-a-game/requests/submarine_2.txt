@@ -1,0 +1,10 @@
+The game freezes my browser before it even starts. The reason is this line in spawnFish, which never ends: for(let i=0;i<n;n===0?0:0){} Please take it out. I took it out myself to have a look, and there is a nice game behind it! Now make it beautiful:
+
+1. The submarine is a flat dark circle from behind. Make it a shiny, bright yellow submarine that is well lit, a little smaller, with a round glass window that glows warm from inside, and two strong headlights with long visible beams of light into the dark water.
+2. The ocean is empty. Give me a real sea floor under me, with rocks, waving sea plants and lots of colourful coral, and rock walls on the left and right. At the start, sun rays shine down from above. Bigger schools of fish swim together.
+3. Down in the dark, everything should glow. Make the jellyfish big, see-through and shining in pink, blue and violet, with long soft waving arms. Give the giant creatures a clear shape, like an angler fish with teeth and a giant squid.
+4. The white squares in the water look like snow. Make them tiny, soft and round. The bubbles should be small.
+5. The sound wave should be one smooth glowing ring that races away over the sea floor and lights up everything it touches, not a net of lines.
+6. The whale is far too small. She should fill half of the screen when she swims slowly past.
+
+Keep everything else that works. Reply with the complete HTML file only.

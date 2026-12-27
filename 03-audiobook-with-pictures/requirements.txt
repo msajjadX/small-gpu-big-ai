@@ -1,0 +1,10 @@
+# The voice needs torch 2.8, so everything here uses it.
+torch==2.8.0
+torchaudio==2.8.0
+voxcpm
+diffusers>=0.37
+transformers
+accelerate
+soundfile
+pillow
+imageio-ffmpeg

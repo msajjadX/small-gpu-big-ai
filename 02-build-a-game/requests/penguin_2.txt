@@ -1,0 +1,9 @@
+I played it. I can hear that I collect fish, and the score goes up, but I can not see my penguin at all! A huge white wall fills most of the screen. I think the avalanche is between me and the penguin. Please fix these things:
+
+1. The most important one: I must always see the whole penguin, big in the lower middle of the screen, and the mountain in front of him. Nothing may ever stand between me and him. So do not put the avalanche in front of the camera. Show it as rolling clouds of snow that come in at the left and right edges and the bottom edge of the screen when it is close, with the screen shaking, and a small danger bar.
+2. The snow is one flat grey. Make it bright white with soft blue shadows, bumps, ski tracks and sparkles, so that I feel how fast I go. It should clearly go downhill, with the valley far below.
+3. The mountains look like mushrooms. Make them real sharp mountains with snowy tops, far away in the morning sun. Make the pine trees full and snowy, in many sizes, with a forest on both sides.
+4. The penguin should be cute and round: black back, white belly, orange feet and beak, and a red scarf that flies in the wind.
+5. The ramps should be big, blue and easy to see, and throw him really high, with one full spin and bonus points.
+
+Keep everything else that works. Reply with the complete HTML file only.

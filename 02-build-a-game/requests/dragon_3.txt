@@ -1,0 +1,10 @@
+This is now really fun to play! The view, the curved rings and the combos are perfect, so do not change how the game plays. Only make it more beautiful:
+
+1. The sea is still brown, like mud. Water at sunset is deep blue and violet, with orange and pink light shining on top of the waves. Build it from a surface with many points that really moves up and down in waves, and let the low sun make one long glittering path of light on it. Take away the pale triangle shapes and the half balls that lie on the sea.
+2. The dragon's tail is a row of loose beads. Make it one smooth tail that gets thinner, with small spikes and a pointed end. Give him bigger wings with a bright orange skin between the bones, a longer neck, and a lighter belly.
+3. The fire is hard to see. Make it a thick, long, bright yellow and orange flame that comes out of his mouth and lights up the sea and the rocks.
+4. The rocks are plain brown towers. Make them wild stone needles with rough edges, grass on top and birds flying around them.
+5. A gentle blue to pink to gold sky with a few early stars would be beautiful.
+6. The score and all the text are far too small. People watch this on a phone. Make the score number very big and bold, about one tenth of the screen height, in the top left corner, with the time just as big in the top right corner. All other words, the hearts, the combo and the help text should be at least one twentieth of the screen height, bright, with a dark shadow behind them, and must grow with the window (use vh for the sizes). The final score screen should fill most of the screen. The text may never cover the hero.
+
+Keep everything else exactly as it is. Reply with the complete HTML file only.

@@ -1,0 +1,15 @@
+**/models/
+**/engine/
+**/.venv/
+__pycache__/
+*.part
+brain.log
+my_results.json
+model.log
+**/my_*/
+**/ComfyUI/
+comfy.log
+**/three_slow_knocks*
+movie.log
+build.log
+my_film.mp4
